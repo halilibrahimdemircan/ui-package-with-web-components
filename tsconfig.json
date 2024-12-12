@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+    "jsx": "react", 
+    "target": "es2017",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "declaration": true,
+    "declarationDir": "./dist",
+    "outDir": "./dist", // JavaScript çıktılarının hedef dizini
+    "skipLibCheck": true,
+    "lib": ["dom","esnext"]
+    },
+    "include": ["src/**/*"]
+  }

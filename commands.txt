@@ -1,0 +1,11 @@
+for build:
+    0. Dont forget changing version number
+    1. remove dist folder (rm -rf dist)
+    2. run npx rollup -c 
+    3. run npx tsc
+
+for deploy:
+    1. npm login
+    2. npm publish
+
+
